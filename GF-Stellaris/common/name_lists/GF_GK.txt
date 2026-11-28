@@ -1,4 +1,4 @@
-﻿### Griffin & Kryuger Private Military Contractor
+### Griffin & Kryuger Private Military Contractor
 
 GF_GK = {
 	category = "GF_new_type"

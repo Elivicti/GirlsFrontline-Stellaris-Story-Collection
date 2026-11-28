@@ -1,4 +1,4 @@
-﻿GF_DOLL = {
+GF_DOLL = {
 	category = "GF_doll"
 	randomized = no
 	ship_names = {

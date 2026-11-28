@@ -1,4 +1,4 @@
-﻿### Antarctic Union
+### Antarctic Union
 
 GF_AU = {
 	category = "GF_new_type"

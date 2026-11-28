@@ -1,4 +1,4 @@
-﻿### Union of Rossartrism Nations Coalition
+### Union of Rossartrism Nations Coalition
 
 GF_URNC = {
 	category = "GF_new_type"
