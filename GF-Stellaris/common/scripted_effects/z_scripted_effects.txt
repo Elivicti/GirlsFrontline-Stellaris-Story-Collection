@@ -10,7 +10,7 @@ fallen_empire_cleanse_border_worlds_effect = {
 	}
 	every_controlled_fleet = {
 		limit = {
-			is_real_starbase = yes
+			is_ship_class = shipclass_starbase
 			solar_system = {
 				has_hyperlane_to = event_target:fallen_empire_humiliator
 			}

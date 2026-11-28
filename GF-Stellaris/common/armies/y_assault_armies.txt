@@ -73,7 +73,6 @@ assault_army = {
 				NOR = {
 					has_trait = "trait_mechanical"
 					has_trait = "trait_machine_unit"
-					has_trait = "trait_limited_cybernetic"
 					is_sapient = no
 
 					# GF
@@ -199,7 +198,6 @@ slave_army = {
 			NOR = {
 				has_trait = "trait_mechanical"
 				has_trait = "trait_machine_unit"
-				has_trait = "trait_limited_cybernetic"
 				is_sapient = no
 
 				# GF
@@ -297,7 +295,6 @@ clone_army = {
 			NOR = {
 				has_trait = "trait_mechanical"
 				has_trait = "trait_machine_unit"
-				has_trait = "trait_limited_cybernetic"
 				is_sapient = no
 
 				# GF
@@ -323,96 +320,6 @@ clone_army = {
 		modifier = {
 			factor = 2
 			has_origin = origin_clone_army
-		}
-	}
-}
-
-
-# Psionic Armies
-psionic_army = {
-	damage = 2.0
-	morale_damage = 1.5
-	health = 1.75
-	morale = 2.5
-	collateral_damage = 0.5
-	war_exhaustion = 3.0
-	time = 120
-	icon = GFX_army_type_psionic
-
-	resources = {
-		category = armies
-		cost = {
-			trigger = {
-				from = {
-					country_uses_bio_ships = no
-					is_nomadic = no
-				}
-			}
-			minerals = 250
-		}
-		cost = {
-			trigger = {
-				from = {
-					country_uses_bio_ships = no
-					is_nomadic = yes
-				}
-			}
-			alloys = 125
-		}
-		cost = {
-			trigger = {
-				from = {
-					country_uses_bio_ships = yes
-				}
-			}
-			food = 250
-			mult = @mineral_to_food_cost_ratio
-		}
-
-		upkeep = {
-			energy = 2.5
-		}
-	}
-
-	prerequisites = { "tech_telepathy" }
-	potential_country = {
-		OR = {
-			is_machine_empire = no
-			has_origin = origin_shroud_forged
-		}
-		is_wilderness_empire = no
-	}
-	potential = {
-		from = {
-			has_psionic_species_trait = yes
-			OR = {
-				has_trait = trait_shroud_forged
-				NOR = {
-					has_trait = "trait_mechanical"
-					has_trait = "trait_machine_unit"
-					has_trait = "trait_limited_cybernetic"
-					is_sapient = no
-
-					# GF
-					has_trait = "GF_trait_doll"
-				}
-			}
-		}
-	}
-
-	ai_weight = {
-		base = 100
-		modifier = {
-			set = 0
-			OR = {
-				NOT = { has_technology = tech_telepathy }
-				has_technology = tech_gene_seed_purification
-			}
-		}
-		modifier = {
-			set = 0
-			is_fallen_empire = yes
-			NOT = { is_fanatic_spiritualist = yes }
 		}
 	}
 }
@@ -473,7 +380,6 @@ gene_warrior_army = {
 			NOR = {
 				has_trait = "trait_mechanical"
 				has_trait = "trait_machine_unit"
-				has_trait = "trait_limited_cybernetic"
 				is_sapient = no
 
 				# GF

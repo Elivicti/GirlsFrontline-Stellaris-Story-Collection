@@ -129,10 +129,17 @@ can_species_be_assembled = {
 	NOT = {
 		has_trait = trait_exd
 	}
-	NOT = {
-		AND = {
-			has_trait = trait_mechanical
-			root.owner = { is_individual_machine = yes }
+	NAND = {
+		has_trait = trait_mechanical
+		root.owner = {
+			is_individual_machine = yes
+		}
+	}
+	NAND = {
+		has_virtual_species_trait = yes
+		root.owner = {
+			is_fallen_empire = no
+			has_active_tradition = tr_virtuality_finish
 		}
 	}
 	OR = { # GF
@@ -142,13 +149,7 @@ can_species_be_assembled = {
 		}
 	}
 	NOT = {
-		AND = {
-			has_virtual_species_trait = yes
-			root.owner = {
-				is_fallen_empire = no
-				has_active_tradition = tr_virtuality_finish
-			}
-		}
+		is_being_integrated_by = root.owner
 	}
 	has_population_control = {
 		type = no
@@ -321,16 +322,6 @@ can_fill_ruler_job = {
 	}
 }
 
-# Some parts in code still need to know some more specifics from script
-#this/root = pop job
-is_civilian_job = {
-	OR = {
-		has_job_category = civilian
-		has_job_category = maintenance_drone
-		has_job_category = GF_freedom_class
-	}
-}
-
 # This = leader, leader we'd like to trade
 # Root = country, country that owns the leader currently
 # From = country, country that would receive the leader
@@ -429,5 +420,6 @@ can_trade_leader = {
 	NOR = {
 		has_trait = leader_trait_fotd_scientist
 		has_trait = leader_trait_fotd_commander
+		has_trait = leader_trait_golden_generation
 	}
 }

@@ -477,7 +477,11 @@ GF_set_zion_deep_dive_cooldown_notification_yes = {
 		}
 	}
 }
-GF_set_zion_deep_dive_cooldown_notification_no = {}
+GF_set_zion_deep_dive_cooldown_notification_no = {
+	hidden_effect = {
+		custom_tooltip = $YEARS$ # make pdx happy
+	}
+}
 
 # this = country
 GF_set_zion_deep_dive_cooldown = {
