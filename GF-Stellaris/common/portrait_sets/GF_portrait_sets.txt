@@ -24,57 +24,24 @@ GF_new_types = {
 GF_new_types_robot = {
 	species_class = GF_new_type_robot
 
-	conditional_portraits = {
-		randomizable = { has_synthetic_dawn = yes }
-		playable = { has_synthetic_dawn = yes }
-		portraits = {
-			"sd_hum_robot"
-			"sd_mam_robot"
-			"sd_rep_robot"
-			"sd_avi_robot"
-			"sd_art_robot"
-			"sd_mol_robot"
-			"sd_fun_robot"
-			"ms_robotic_01"
-			"ms_robotic_02"
-			"ms_human_01_machine"
-		}
-	}
-
-	conditional_portraits = {
-		randomizable = {
-			OR = {
-				has_synthetic_dawn = yes
-				AND = {
-					has_machine_age_dlc = yes
-					has_plantoids = yes
-				}
-			}
-			# The create_species effect can't properly take the possible trigger below into account.
-			# Work around this by disabling this class for species randomization after game start.
-			NOT = {
-				has_global_flag = game_started
-			}
-		}
-		playable = {
-			OR = {
-				has_synthetic_dawn = yes
-				AND = {
-					has_machine_age_dlc = yes
-					has_plantoids = yes
-				}
-			}
-		}
-		portraits = {
-			"sd_pla_robot"
-		}
+	portraits = {
+		"sd_hum_robot"
+		"sd_mam_robot"
+		"sd_rep_robot"
+		"sd_avi_robot"
+		"sd_art_robot"
+		"sd_mol_robot"
+		"sd_fun_robot"
+		"sd_pla_robot"
+		"ms_robotic_01"
+		"ms_robotic_02"
+		"ms_human_01_machine"
 	}
 
 	conditional_portraits = {
 		randomizable = {
 			AND = {
 				OR = {
-					has_synthetic_dawn = yes
 					has_machine_age_dlc = yes
 				}
 				has_lithoids = yes
@@ -83,7 +50,6 @@ GF_new_types_robot = {
 		playable = {
 			AND = {
 				OR = {
-					has_synthetic_dawn = yes
 					has_machine_age_dlc = yes
 				}
 				has_lithoids = yes
@@ -96,22 +62,22 @@ GF_new_types_robot = {
 
 	conditional_portraits = {
 		randomizable = {
-			AND = {
-				OR = {
-					has_synthetic_dawn = yes
-					has_machine_age_dlc = yes
-				}
-				has_necroids = yes
-			}
+			has_lithoids = yes
 		}
 		playable = {
-			AND = {
-				OR = {
-					has_synthetic_dawn = yes
-					has_machine_age_dlc = yes
-				}
-				has_necroids = yes
-			}
+			has_lithoids = yes
+		}
+		portraits = {
+			"lith_machine"
+		}
+	}
+
+	conditional_portraits = {
+		randomizable = {
+			has_necroids = yes
+		}
+		playable = {
+			has_necroids = yes
 		}
 		portraits = {
 			"nec_machine"
@@ -120,22 +86,10 @@ GF_new_types_robot = {
 
 	conditional_portraits = {
 		randomizable = {
-			AND = {
-				OR = {
-					has_synthetic_dawn = yes
-					has_machine_age_dlc = yes
-				}
-				has_aquatics = yes
-			}
+			has_aquatics = yes
 		}
 		playable = {
-			AND = {
-				OR = {
-					has_synthetic_dawn = yes
-					has_machine_age_dlc = yes
-				}
-				has_aquatics = yes
-			}
+			has_aquatics = yes
 		}
 		portraits = {
 			"aqu_machine"
@@ -144,22 +98,10 @@ GF_new_types_robot = {
 
 	conditional_portraits = {
 		randomizable = {
-			AND = {
-				OR = {
-					has_synthetic_dawn = yes
-					has_machine_age_dlc = yes
-				}
-				has_toxoids = yes
-			}
+			has_toxoids = yes
 		}
 		playable = {
-			AND = {
-				OR = {
-					has_synthetic_dawn = yes
-					has_machine_age_dlc = yes
-				}
-				has_toxoids = yes
-			}
+			has_toxoids = yes
 		}
 		portraits = {
 			"tox_machine"
@@ -167,8 +109,12 @@ GF_new_types_robot = {
 	}
 
 	conditional_portraits = {
-		randomizable = { has_machine_age_dlc = yes }
-		playable = { has_machine_age_dlc = yes }
+		randomizable = {
+			has_machine_age_dlc = yes
+		}
+		playable = {
+			has_machine_age_dlc = yes
+		}
 		portraits = {
 			"synth_machine_01"
 			"synth_machine_02"
@@ -183,20 +129,8 @@ GF_new_types_robot = {
 	}
 
 	conditional_portraits = {
-		randomizable = {
-			has_rick_the_cube_dlc = yes
-			OR = {
-				has_synthetic_dawn = yes
-				has_machine_age_dlc = yes
-			}
-		}
-		playable = {
-			has_rick_the_cube_dlc = yes
-			OR = {
-				has_synthetic_dawn = yes
-				has_machine_age_dlc = yes
-			}
-		}
+		randomizable = { has_rick_the_cube_dlc = yes }
+		playable = { has_rick_the_cube_dlc = yes }
 		portraits = {
 			"cyb_machine"
 		}
