@@ -48,17 +48,22 @@ building_GF_shrike_den = {
 		pop_amenities_usage_mult = @GF_shrike_den_army_amenities_usage_mult
 		planet_stability_add = @GF_shrike_den_army_planet_stability_add
 
-		mult = v_GF_shrike_army_cnt
+		mult = carrier.v_GF_shrike_army_cnt
 	}
 
 	on_built = {
-		if = {
-			limit = { NOT = { has_planet_flag = flag_p_GF_shrike_den } }
-			set_timed_planet_flag = {
-				flag = flag_p_GF_shrike_den
-				days = 30
+		carrier = {
+			if = {
+				limit = {
+					is_scope_type = planet
+					NOT = { has_planet_flag = flag_p_GF_shrike_den }
+				}
+				set_timed_planet_flag = {
+					flag = flag_p_GF_shrike_den
+					days = 30
+				}
+				planet_event = { id = GF_planet_effect.10 }
 			}
-			planet_event = { id = GF_planet_effect.10 }
 		}
 	}
 }
