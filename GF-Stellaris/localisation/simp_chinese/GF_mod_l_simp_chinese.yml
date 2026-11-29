@@ -335,6 +335,8 @@
  mod_GF_doll_pops_upkeep_mult: "$GF_doll_pops$维护费"
  mod_GF_doll_pops_consumer_goods_upkeep_mult: "$GF_doll_pops$ £consumer_goods£ $consumer_goods$维护费"
 
+ GF_relic_department_faction: "$GF_faction_name_relic_department$"
+
 ############
  mod_GF_planet_dormancy_upkeep_mult: "人形休眠舱位维护费"
  mod_GF_planet_dormancy_energy_upkeep_add: "人形休眠舱位 £energy£ 维护费"
