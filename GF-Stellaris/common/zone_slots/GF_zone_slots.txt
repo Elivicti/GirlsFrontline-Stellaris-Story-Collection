@@ -57,8 +57,8 @@ GF_slot_industrial = {
 GF_slot_autocity_nexus = {
 	unlock = { always = yes }
 	start = GF_zone_autocity_nexus
-	include = {
-		GF_zone_autocity_nexus
+	included_zone_sets = {
+		GF_zone_set_autocity_nexus
 	}
 }
 GF_slot_autocity_01 = {
@@ -69,8 +69,8 @@ GF_slot_autocity_01 = {
 }
 GF_slot_autocity_02 = {
 	unlock = { always = yes }
-	include = {
-		GF_zone_autocity_city_expand
+	included_zone_sets = {
+		GF_zone_set_autocity_expand
 	}
 }
 

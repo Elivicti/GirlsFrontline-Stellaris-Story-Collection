@@ -288,6 +288,8 @@ GF_zone_autocity_nexus = {
 		owner = { GF_can_build_automated_city = yes }
 	}
 
+	zone_sets = { GF_zone_set_autocity_nexus }
+
 	included_building_sets = {
 		GF_automated_city_government
 		GF_automated_city_generic
@@ -324,6 +326,8 @@ GF_zone_autocity_city_expand = {
 		exists = owner
 		owner = { GF_can_build_automated_city = yes }
 	}
+
+	zone_sets = { GF_zone_set_autocity_expand }
 
 	included_building_sets = {
 		GF_automated_city_government
