@@ -515,16 +515,19 @@ GF_collapser = {
 
 	weight = {
 		weight = @specialist_job_weight # Fairly important job
-		mult = value:job_weights_modifier|JOB|GF_collapser|RESOURCE|GF_nyto_collapse_liquid|
 		modifier = {
-			factor = 2
-			is_enslaved = yes
-			can_take_servant_job = no
+			factor = 0.2
+			has_citizenship_rights = no
+			NOT = { has_trait = trait_mechanical }
 		}
-		# modifier = {
-		# 	factor = 5
-		# 	has_job = GF_collapser
-		# }
+		modifier = {
+			factor = 0.1
+			can_take_servant_job = yes
+		}
+		modifier = {
+			factor = 10
+			owner = { has_deficit = GF_nyto_collapse_liquid }
+		}
 	}
 }
 
@@ -671,10 +674,10 @@ GF_reverse_collapser_refinery = {
 			factor = 0.1
 			can_take_servant_job = yes
 		}
-		# modifier = {
-		# 	factor = 7
-		# 	has_job = GF_reverse_collapser_refinery
-		# }
+		modifier = {
+			factor = 0.1
+			owner = { has_deficit = GF_nyto_collapse_liquid }
+		}
 	}
 }
 
@@ -769,10 +772,10 @@ GF_reverse_collapser_industry = {
 			factor = 0.1
 			can_take_servant_job = yes
 		}
-		# modifier = {
-		# 	factor = 7
-		# 	has_job = GF_reverse_collapser_industry
-		# }
+		modifier = {
+			factor = 0.1
+			owner = { has_deficit = GF_nyto_collapse_liquid }
+		}
 	}
 }
 
@@ -821,10 +824,10 @@ GF_reverse_collapser_research = {
 			factor = 0.1
 			can_take_servant_job = yes
 		}
-		# modifier = {
-		# 	factor = 7
-		# 	has_job = GF_reverse_collapser_research
-		# }
+		modifier = {
+			factor = 0.1
+			owner = { has_deficit = GF_nyto_collapse_liquid }
+		}
 	}
 }
 
