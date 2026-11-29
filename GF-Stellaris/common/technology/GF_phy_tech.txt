@@ -132,7 +132,6 @@ GF_tech_collapse_power_core = {
 	tier = 4
 	cost   = @GFTech_tier5cost2
 	weight = @GFTech_tier5weight1
-	ai_update_type = all
 	potential = {
 		GF_can_research_tech_trigger = { TECH = GF_tech_collapse_power_core }
 	}
@@ -175,7 +174,6 @@ GF_tech_collapse_jump_drive = {
 	tier = 5
 	cost   = @GFTech_tier5cost3
 	weight = @GFTech_tier5weight2
-	ai_update_type = all
 	potential = {
 		GF_can_research_tech_trigger = { TECH = GF_tech_collapse_jump_drive }
 	}
@@ -312,7 +310,6 @@ GF_tech_combat_ogas_computers = {
 	tier = 5
 	cost = @GFTech_tier5cost4
 	category = { computing }
-	ai_update_type = military
 	is_rare = yes
 
 	prerequisites = {
@@ -336,7 +333,6 @@ GF_tech_miniaturized_collapse_lance = {
 	tier = 5
 	cost = @GFTech_tier5cost4
 	category = { particles }
-	ai_update_type = military
 	is_rare = yes
 	
 	prerequisites = {
@@ -360,7 +356,6 @@ GF_tech_collapse_slingshot_protocal = {
 	tier = 5
 	cost = @GFTech_tier5cost4
 	category = { particles }
-	ai_update_type = military
 	is_rare = yes
 	
 	prerequisites = {
@@ -410,7 +405,6 @@ GF_tech_reverse_collapse_gateway = {
 	tier = 5
 	cost = @GFTech_tier5cost3
 	category = { particles }
-	ai_update_type = military
 	is_rare = yes
 
 	potential = {
@@ -456,7 +450,6 @@ GF_tech_collapse_shield_dampener = {
 	tier = 5
 	cost = @GFTech_tier5cost3
 	category = { particles }
-	ai_update_type = military
 	is_rare = yes
 
 	potential = { GF_can_research_tech_trigger = { TECH = GF_tech_collapse_shield_dampener } }

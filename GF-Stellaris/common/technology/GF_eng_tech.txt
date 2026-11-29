@@ -425,7 +425,6 @@ GF_tech_ship_collapse_armor = {
 	tier = 4
 	cost   = @GFTech_tier5cost1
 	weight = @GFTech_tier5weight1
-	ai_update_type = all
 	potential = {
 		GF_can_research_tech_trigger = { TECH = GF_tech_ship_collapse_armor }
 	}
@@ -458,7 +457,6 @@ GF_tech_fire_support_ship = {
 	tier = 5
 	cost = @GFTech_tier5cost3
 	category = { voidcraft }
-	ai_update_type = military
 	is_rare = yes
 
 	potential = {
@@ -493,7 +491,6 @@ GF_tech_reverse_collapse_gateway_beacon = {
 	tier = 5
 	cost = @GFTech_tier5cost3
 	category = { voidcraft }
-	ai_update_type = military
 	is_rare = yes
 
 	potential = {

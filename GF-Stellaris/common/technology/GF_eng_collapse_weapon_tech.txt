@@ -2,7 +2,6 @@ GF_tech_collapse_missile = {
 	area = engineering
 	tier = 5
 	category = { propulsion }
-	ai_update_type = military
 
 	cost = @GFTech_tier5cost3
 	weight = @GFTech_tier5weight1
@@ -59,7 +58,6 @@ GF_tech_collapse_torpedo = {
 	area = engineering
 	tier = 5
 	category = { propulsion }
-	ai_update_type = military
 
 	cost = @GFTech_tier5cost3
 	weight = @GFTech_tier5weight1
@@ -116,7 +114,6 @@ GF_tech_collapse_mass_accelerator = {
 	area = engineering
 	tier = 5
 	category = { propulsion }
-	ai_update_type = military
 
 	cost = @GFTech_tier5cost3
 	weight = @GFTech_tier5weight1
@@ -173,7 +170,6 @@ GF_tech_collapse_artillery = {
 	area = engineering
 	tier = 5
 	category = { propulsion }
-	ai_update_type = military
 
 	cost = @GFTech_tier5cost3
 	weight = @GFTech_tier5weight1
@@ -230,7 +226,6 @@ GF_tech_collapse_cannon = {
 	area = engineering
 	tier = 5
 	category = { propulsion }
-	ai_update_type = military
 
 	cost = @GFTech_tier5cost3
 	weight = @GFTech_tier5weight1
@@ -287,7 +282,6 @@ GF_tech_strike_craft_nb200 = {
 	area = engineering
 	tier = 5
 	category = { voidcraft }
-	ai_update_type = military
 
 	cost = @GFTech_tier5cost3
 	weight = @GFTech_tier5weight1
