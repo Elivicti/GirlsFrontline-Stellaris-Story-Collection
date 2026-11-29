@@ -43,3 +43,8 @@
  GF_factions.2000.title: "[TargetFaction.Owner.GetName]的主流思潮发生转变"
  GF_factions.2000.desc.start: "随着长期以来§Y[TargetFaction.GetName]§!支持率的不断增长，§Y[TargetFaction.Owner.GetName]§!终于接纳了这个派系，接受了他们的核心价值观和政策。"
  GF_factions.2000.desc.GF_doll_rights_organization: "因为接纳了此派系，帝国的主流思潮变成了§H平等主义§!。\n\n"
+
+ materialist_visual_ethic: "£materialist£"
+ egalitarian_visual_ethic: "£egalitarian£"
+ fanatic_materialist_visual_ethic: "£fanatic_materialist£"
+ fanatic_egalitarian_visual_ethic: "£fanatic_egalitarian£"
