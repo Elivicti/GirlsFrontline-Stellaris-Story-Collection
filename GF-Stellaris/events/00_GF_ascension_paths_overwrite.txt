@@ -35,8 +35,19 @@ country_event = {
 
 country_event = {
 	id = utopia.2500
-	title = "utopia.2500.name"
-	desc = "utopia.2500.desc"
+	title = utopia.2500.name
+	desc = {
+		trigger = {
+			NOT = { has_origin = origin_unplugged }
+		}
+		text = utopia.2500.desc
+	}
+	desc = {
+		trigger = {
+			has_origin = origin_unplugged
+		}
+		text = utopia.2500.desc.unplugged
+	}
 	picture = GFX_evt_cybernetics
 	show_sound = event_laboratory_sound
 	trackable = yes
@@ -63,6 +74,17 @@ country_event = {
 					owner = root
 				}
 			}
+		}
+	}
+
+	after = {
+		if = {
+			limit = {
+				has_machine_age_dlc = yes
+				has_origin = origin_unplugged
+			}
+			set_country_flag = augmentation_center_available
+			custom_tooltip = "utopia.2500.unplugged.tt"
 		}
 	}
 }
