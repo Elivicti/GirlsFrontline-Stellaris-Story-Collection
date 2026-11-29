@@ -22,6 +22,7 @@ GF_EMPIRE_URNC = {
 	civics = {
 		"GF_civic_URNC"
 		"GF_civic_KCCO"
+		"GF_civic_GOSPLAN"
 	}
 	ethic = "ethic_egalitarian"
 	ethic = "ethic_militarist"
@@ -99,6 +100,7 @@ GF_EMPIRE_AU = {
 	civics = {
 		"GF_civic_AU"
 		"GF_civic_TASA"
+		"GF_civic_driller"
 	}
 	ethic = "ethic_authoritarian"
 	ethic = "ethic_militarist"
@@ -177,6 +179,7 @@ GF_EMPIRE_GK = {
 	civics = {
 		"GF_civic_GK"
 		"GF_civic_IOP"
+		"GF_civic_svarog"
 	}
 	ethic = "ethic_egalitarian"
 	ethic = "ethic_xenophile"

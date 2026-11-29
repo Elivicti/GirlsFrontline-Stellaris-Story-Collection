@@ -20,6 +20,10 @@ GF_origin_commonwealth = {
 	}
 	initializers = { sol_system_initializer }
 
+	modifier = {
+		country_government_civic_points_add = 1
+	}
+
 	advanced_start = yes
 	max_once_global = yes
 
