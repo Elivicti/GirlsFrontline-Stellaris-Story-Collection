@@ -35,17 +35,17 @@
  GF_mega.104.a: "$EXCELLENT$"
 
 
- GF_mega.184.name:0 "§Y[from.System.GetName]§!已控制"
- GF_mega.184.desc:0 "我们及时地重新取得了§Y[from.System.GetName]§!星系的控制权，§Y[from.GetName]§!的自毁程序已终止。\n\n"
- GF_mega.184.a:0 "很好。"
+ GF_mega.184.name: "§Y[from.System.GetName]§!已控制"
+ GF_mega.184.desc: "我们及时地重新取得了§Y[from.System.GetName]§!星系的控制权，§Y[from.GetName]§!的自毁程序已终止。\n\n"
+ GF_mega.184.a: "很好。"
 
- GF_mega.190.name:0 "失去§Y[from.GetName]§!"
- GF_mega.190.desc:0 "我们失去了§Y[from.System.GetName]§!星系的控制权，一并失去的还有位于该星系的§Y[from.GetName]§!。\n\n我们需要尽快重新控制§Y[from.System.GetName]§!星系，否则§Y[from.GetName]§!内置的安全协议将在§H90§! £time£ 后（§H[from.computing_center_expire_date]§!）启动自毁程序。\n"
- GF_mega.190.a:0 "已知晓。"
+ GF_mega.190.name: "失去§Y[from.GetName]§!"
+ GF_mega.190.desc: "我们失去了§Y[from.System.GetName]§!星系的控制权，一并失去的还有位于该星系的§Y[from.GetName]§!。\n\n我们需要尽快重新控制§Y[from.System.GetName]§!星系，否则§Y[from.GetName]§!内置的安全协议将在§H90§! £time£ 后（§H[from.computing_center_expire_date]§!）启动自毁程序。\n"
+ GF_mega.190.a: "已知晓。"
 
- GF_mega.191.name:0 "§Y$GF_computing_center_3$§!已自毁"
- GF_mega.191.desc:0 "我们未能及时取得§Y[from.GetName]§!星系的控制权，§Y$GF_computing_center_3$§!的自毁程序已启动。\n\n"
- GF_mega.191.a:0 "看来得重新建造一座了……"
+ GF_mega.191.name: "§Y$GF_computing_center_3$§!已自毁"
+ GF_mega.191.desc: "我们未能及时取得§Y[from.GetName]§!星系的控制权，§Y$GF_computing_center_3$§!的自毁程序已启动。\n\n"
+ GF_mega.191.a: "看来得重新建造一座了……"
 
  GF_mega.196.name: "已拆除§Y$GF_computing_center_3$§!"
  GF_mega.196.desc: "位于§Y[From.GetName]§!的$GF_computing_center_3$已被成功拆除，现在我们可以在其他星系重新建造$GF_computing_center_3$了。\n\n"

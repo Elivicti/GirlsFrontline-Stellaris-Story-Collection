@@ -8,12 +8,12 @@
  col_GF_auto_colony_desc: "$col_GF_auto_colony_tt$"
 
 
-#  col_GF_automated_city_base_resource:0 "基础资源自动化专精"
-#  col_GF_automated_city_base_resource_desc:0 "这个自动化星球专注于进行基础资源的生产。"
-#  col_GF_automated_city_advanced_resource:0 "进阶资源自动化专精"
-#  col_GF_automated_city_advanced_resource_desc:0 "这个自动化星球专注于进行进阶资源的生产。"
-#  col_GF_automated_city_special_resource:0 "特殊资源自动化专精"
-#  col_GF_automated_city_special_resource_desc:0 "这个自动化星球专注于进行特殊资源的生产。"
+#  col_GF_automated_city_base_resource: "基础资源自动化专精"
+#  col_GF_automated_city_base_resource_desc: "这个自动化星球专注于进行基础资源的生产。"
+#  col_GF_automated_city_advanced_resource: "进阶资源自动化专精"
+#  col_GF_automated_city_advanced_resource_desc: "这个自动化星球专注于进行进阶资源的生产。"
+#  col_GF_automated_city_special_resource: "特殊资源自动化专精"
+#  col_GF_automated_city_special_resource_desc: "这个自动化星球专注于进行特殊资源的生产。"
 
  col_GF_automated_city: "$pc_GF_automated_city$"
  col_GF_automated_city_tt: "这个$pc_GF_automated_city$$col_GF_automated_city_desc$"

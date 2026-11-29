@@ -1,10 +1,10 @@
 ﻿l_simp_chinese:
 
- GF_councilor_ruler_commonwealth:0 "$GF_RT_OGAS$"
- GF_councilor_ruler_commonwealth_desc:0 "由绝对智能的AI对国家进行管理。"
+ GF_councilor_ruler_commonwealth: "$GF_RT_OGAS$"
+ GF_councilor_ruler_commonwealth_desc: "由绝对智能的AI对国家进行管理。"
 
- GF_councilor_ruler_subnet:0 "子网自动化处理核心"
- GF_councilor_ruler_subnet_desc:0 "由隶属于宗主国的绝对智能AI的一个子节点对国家进行管理。"
+ GF_councilor_ruler_subnet: "子网自动化处理核心"
+ GF_councilor_ruler_subnet_desc: "由隶属于宗主国的绝对智能AI的一个子节点对国家进行管理。"
 
 
  GF_councilor_URNC: "人民委员会主席"
@@ -63,12 +63,12 @@
 
  council_agenda_GF_agenda_doll_cloud_network_name: "心智云图网络"
  council_agenda_GF_agenda_doll_cloud_network_desc: "通过齐纳协议将人形的心智构成分布式网络，来辅助计算与协助完成任务。"
- GF_is_doll_leader_tooltip:0 "是§Y$GF_ANDROID$§!领袖"
- GF_agenda_doll_cloud_network_no_doll_leader_tooltip:0 "§H注意：§!帝国内§R没有§!人形领袖，议程启动效果将§R无效§!\n\n"
+ GF_is_doll_leader_tooltip: "是§Y$GF_ANDROID$§!领袖"
+ GF_agenda_doll_cloud_network_no_doll_leader_tooltip: "§H注意：§!帝国内§R没有§!人形领袖，议程启动效果将§R无效§!\n\n"
  GF_agenda_doll_cloud_network_effect_tooltip: "在§H议程生效§!期间：\n§Y[ruler.GetName]§!获得特质：['concept_GF_trait_leader_doll_cloud_network']\n§Y人形领袖§!获得特质：['concept_GF_trait_leader_doll_cloud_network_node']"
- GF_agenda_doll_cloud_network_governor_effect_tooltip:0 "每个§Y人形$official$§!产生的£empire£ §Y帝国§!效应：$TABBED_NEW_LINE$—$MOD_EMPIRE_SIZE_POPS_MULT$: $@GF_agenda_doll_cloud_network_pop_size_mult|%0=-$"
- GF_agenda_doll_cloud_network_scientist_effect_tooltip:0 "每个§Y人形$scientist$§!产生的£empire£ §Y帝国§!效应：$TABBED_NEW_LINE$—$MOD_SHIP_ANOMALY_RESEARCH_SPEED$: $@GF_agenda_doll_cloud_network_anomaly_speed_mult|%0=+$"
- GF_agenda_doll_cloud_network_commander_effect_tooltip:0 "每个§Y人形$commander$§!产生的£empire£ §Y帝国§!效应：$TABBED_NEW_LINE$—$MOD_SHIP_SPEED_MULT$: $@GF_agenda_doll_cloud_network_ship_speed|%0=+$$TABBED_NEW_LINE$—$MOD_ARMY_COLLATERAL_DAMAGE_MULT$: §Y$@GF_agenda_doll_cloud_network_collateral_damage|%0=$§!"
+ GF_agenda_doll_cloud_network_governor_effect_tooltip: "每个§Y人形$official$§!产生的£empire£ §Y帝国§!效应：$TABBED_NEW_LINE$—$MOD_EMPIRE_SIZE_POPS_MULT$: $@GF_agenda_doll_cloud_network_pop_size_mult|%0=-$"
+ GF_agenda_doll_cloud_network_scientist_effect_tooltip: "每个§Y人形$scientist$§!产生的£empire£ §Y帝国§!效应：$TABBED_NEW_LINE$—$MOD_SHIP_ANOMALY_RESEARCH_SPEED$: $@GF_agenda_doll_cloud_network_anomaly_speed_mult|%0=+$"
+ GF_agenda_doll_cloud_network_commander_effect_tooltip: "每个§Y人形$commander$§!产生的£empire£ §Y帝国§!效应：$TABBED_NEW_LINE$—$MOD_SHIP_SPEED_MULT$: $@GF_agenda_doll_cloud_network_ship_speed|%0=+$$TABBED_NEW_LINE$—$MOD_ARMY_COLLATERAL_DAMAGE_MULT$: §Y$@GF_agenda_doll_cloud_network_collateral_damage|%0=$§!"
 
  GF_councilor_scanner: "战略资源工程研究官"
  GF_councilor_scanner_female: "$GF_councilor_scanner$"
