@@ -1,8 +1,10 @@
 ﻿l_simp_chinese:
 #################
- GF_Stellaris_Update_Log: "§R注意：新版本不保证与旧版存档的兼容性，载入旧版存档前请备份存档§!\n\n$GF_Stellaris_Log_20260705$\n\n$GF_Stellaris_Update_Log_Tip$"
+ GF_Stellaris_Update_Log: "§R注意：新版本不保证与旧版存档的兼容性，载入旧版存档前请备份存档§!\n\n$GF_Stellaris_Log_20261129$\n\n$GF_Stellaris_Update_Log_Tip$"
 
  GF_Stellaris_Update_Log_Tip: "要获取更详细的§Y更新日志§!，请前往§Y创意工坊页面§!查看§Y改动说明§!。\n\n如果您在使用过程中对本机功能还有其他建议，或者发现系统错误，请向OGAS维护与升级部门主管安娜小姐反馈，QQ群：1035699926\n其他开发者若要接入本机系统，请参阅§Y000_documentation§!目录。"
+
+ GF_Stellaris_Log_20261129: "1. 适配§Y4.6§!\n 2. 为§Y$pft_GF_relic_department$§!和§Y$pft_GF_doll_rights_organization$§!添加管理派系操作\n3. §Y$GF_origin_commonwealth$§!起源现在允许开局时选择3个国民理念\n4. 调整开局时各区划的数量"
 
  # 2026.7.5
  GF_Stellaris_Log_20260705: "1. 适配§Y4.4§!\n2. §Y$NAME_GF_sf_via_dolorosa$§!事件链中的部分事件添加手动重选目标的选项，以避免偶发的事件目标丢失导致的事件链卡死\n3. 上调§Y$pc_GF_sf_machine$区划§!提供的住房数量，调整住房减免修正的位置\n4. 新增§Y$GF_SHIP_AURA_COLLAPSE_SHIELD_DAMPENER$§!光环部件和相关科技\n99. 文本与图片、图标优化"
