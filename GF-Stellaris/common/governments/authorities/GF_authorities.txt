@@ -11,10 +11,12 @@ GF_auth_commonwealth = {
 	possible = {
 		is_nomadic = no
 		ethics = {
+			NOT = { value = ethic_gestalt_consciousness }
 			NOR = {
-				value = ethic_gestalt_consciousness
+				text = civic_tooltip_not_spiritualist
 				value = ethic_spiritualist
 				value = ethic_fanatic_spiritualist
+				value = ethic_absolute_spiritualist
 			}
 		}
 		civics = {

@@ -158,6 +158,10 @@ country_event = {
 					country_remove_ethic = ethic_fanatic_spiritualist
 					country_add_ethic = ethic_fanatic_materialist
 				}
+				ethic_absolute_spiritualist = {
+					country_remove_ethic = ethic_absolute_spiritualist
+					country_add_ethic = ethic_absolute_materialist
+				}
 			}
 			change_government = {
 				authority = GF_auth_OGAS_subnet

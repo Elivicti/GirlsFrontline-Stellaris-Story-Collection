@@ -22,19 +22,13 @@ country_event = {
 	desc = {
 		text = GF_recover_plan.1.desc
 		trigger = {
-			NOR = {
-				has_ethic = ethic_authoritarian
-				has_ethic = ethic_fanatic_authoritarian
-			}
+			is_authoritarian = no
 		}
 	}
 	desc = {
 		text = GF_recover_plan.1.desc.authoritarian
 		trigger = {
-			OR = {
-				has_ethic = ethic_authoritarian
-				has_ethic = ethic_fanatic_authoritarian
-			}
+			is_authoritarian = yes
 		}
 	}
 	picture = GFX_evt_GF_protected_purify_wall

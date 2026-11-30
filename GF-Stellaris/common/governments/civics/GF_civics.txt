@@ -7,8 +7,10 @@ GF_civic_URNC = {
 	possible = {
 		ethics = {
 			NOR = {
+				text = civic_tooltip_not_authoritarian
 				value = ethic_authoritarian
 				value = ethic_fanatic_authoritarian
+				value = ethic_absolute_authoritarian
 			}
 		}
 		civics = {
@@ -111,8 +113,10 @@ GF_civic_AU = {
 	possible = {
 		ethics = {
 			OR = {
+				text = civic_tooltip_materialist
 				value = ethic_materialist
 				value = ethic_fanatic_materialist
+				value = ethic_absolute_materialist
 			}
 		}
 		civics = {
@@ -217,8 +221,10 @@ GF_civic_GK = {
 	possible = {
 		ethics = {
 			NOR = {
+				text = civic_tooltip_not_xenophobe
 				value = ethic_xenophobe
 				value = ethic_fanatic_xenophobe
+				value = ethic_absolute_xenophobe
 			}
 		}
 		civics = {
